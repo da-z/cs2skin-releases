@@ -6,6 +6,8 @@ with the native Linux version of CS2. There is no Windows or macOS version.
 You pick weapon skins, knives, gloves, agents, stickers, charms, and a music kit in the app. While CS2 is running, the
 app writes your choices into the game's memory. Only you see them, on your own computer.
 
+![CS2 Skin Tester listing AK-47 skins, with Fire Serpent selected](screenshot.png)
+
 ## Read this first
 
 This app is **only for testing, on local servers and workshop maps**.
