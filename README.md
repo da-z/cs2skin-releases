@@ -34,8 +34,6 @@ keeps you off VAC-secured servers, but it is not a guarantee against a ban.
 | ![Loadout with Desert Eagle Printstream, AK-47 Fire Serpent and AWP Gunnir](screenshots/loadout.png) | ![Finish page for AK-47 Fire Serpent with wear, seed, StatTrak, name tag and sticker slots](screenshots/stickers.png) |
 | **Agent patches** | **Music kit previews** |
 | ![Agent (CT) Customize screen with three patch slots](screenshots/agent-patches.png) | ![Music kit browser with MVP 1/MVP 2 and MVP 1/MVP 2/MVP 3 listen buttons, MVP 2 playing](screenshots/music-previews.png) |
-| **Dark theme** | |
-| ![AK-47 skin browser in the dark theme](screenshots/dark.png) | |
 
 ## Install
 
