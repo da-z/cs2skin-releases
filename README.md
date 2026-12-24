@@ -3,8 +3,8 @@
 Try any CS2 skin on any weapon before buying it. CS2 Skin Tester is a desktop app for **Linux x86_64 only** and works
 with the native Linux version of CS2. There is no Windows or macOS version.
 
-The app is written in [Blood](https://blood-lang.org). You pick weapon skins, knives, gloves, agents and their patches,
-stickers, charms, and a music kit in the app. While CS2 is running, the app writes your choices into the game's memory.
+The app is built with SwiftUI. You pick weapon skins, knives, gloves, agents and their patches, stickers, charms, and a
+music kit in the app. While CS2 is running, the app writes your choices into the game's memory.
 Only you see them, on your own computer.
 
 ![CS2 Skin Tester listing AK-47 skins, with Fire Serpent selected](screenshot.png)
@@ -50,18 +50,16 @@ loadout and cached data, delete `~/.config/cs2skin` and `~/.cache/cs2skin`.
 
 ## Requirements
 
-- **Linux on x86_64** with glibc 2.38 or newer (Ubuntu 24.04 or newer, Debian 13 or newer, Fedora 39 or newer, or Arch
-  Linux).
+- **Linux on x86_64** with glibc 2.44 or newer.
 - **A Wayland session.** The app has no X11 support. On X11, it prints `the window could not be made` and exits.
 - **The native Linux version of CS2**, not the Windows version running under Proton.
-- **A working Vulkan driver** for the bundled wgpu renderer.
 - **FUSE** (`fusermount3` or `fusermount`), which AppImages need to mount. Without FUSE, run the AppImage with
   `--appimage-extract-and-run`. That option unpacks the app into your temporary folder and may leave it there.
-- **Standard Linux desktop libraries:** Wayland client, xkbcommon, XCB (with xcb-randr), Fontconfig, FreeType, HarfBuzz,
-  and their usual dependencies (libpng, zlib, GLib, expat, ffi, Xau, Xdmcp, graphite2, bzip2, brotli). The AppImage
-  bundles wgpu-native, the a2x files, and the item lists.
-- **For the MVP anthem preview:** one of `mpg123`, `mpv`, or `ffplay` on your PATH. Without one, the warning line says
-  what is missing.
+- **Standard Linux desktop libraries:** Cairo, Fontconfig, FreeType, HarfBuzz, libpng, xkbcommon, Wayland client
+  libraries, EGL, OpenGL ES, D-Bus, zlib, libcurl, and the C++ runtime. The AppImage bundles newer copies of
+  `wayland-client` and HarfBuzz for systems with older versions.
+- **For the MVP anthem preview:** `libmpg123` and the PulseAudio client library (`libpulse-simple`, which also works
+  with PipeWire). Without them, the warning line says what is missing.
 - **An internet connection (optional)** for downloading preview images as you browse and refreshing item lists; keep
   `curl` on your PATH for that. Offline, the app still works using bundled item lists, but rows show empty image
   frames. Downloads use HTTPS and connect only to `community.akamai.steamstatic.com` and `cdn.steamstatic.com`
